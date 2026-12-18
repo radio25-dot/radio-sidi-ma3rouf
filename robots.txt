@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://radio-sidi-ma3rouf.vercel.app/sitemap.xml
